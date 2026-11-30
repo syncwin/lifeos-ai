@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### Added
+- `docs/features/` (repo root, not shipped): one feature doc per plugin and an index, plus the owner rule in `AGENTS.md` that every feature change updates its doc in the same PR.
+
 ### Removed
 - `dev/scripts/sync_shared.py`: it read the `shared/` folder, which no longer exists; `dev/scripts/sync_plugin_refs.py` replaced it. Maintainer tooling only, nothing shipped changes.
 

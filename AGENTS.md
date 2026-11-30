@@ -25,7 +25,8 @@ Shared rules live once in `adapters/claude/skills/lifeos/references/`. `dev/plug
 - Keep each `SKILL.md` short; shared rules live once in the core and are copied per module. Skills point to `${CLAUDE_PLUGIN_ROOT}/references/<file>` (a `../` path leaves the skill folder and fails the validator). Every module skill, starter and stage alike, carries a line (stages word it per stage, since the validator flags verbatim repeats) that it needs the core `lifeos` plugin and stops when its tools are missing. Module router tables (self, work, device) are the core rows whose skill lives in that module; `sync_plugin_refs.py --check` fails when they differ. Specific stage rows come before module starter rows.
 - On release bump `version` (and `metadata.version`) in every plugin's `plugin.json` and the marketplace entries together; add a `CHANGELOG.md` entry (root and `adapters/claude/` copies identical; each module plugin keeps its own short changelog).
 - Never publish secrets or private data (keys, tokens, personal contact data, client names, internal URLs, local paths).
+- **No half-baked or undocumented feature (owner rule):** each feature ships complete, working and custom-tested, with a feature doc (what, how, why) in `docs/features/` (see its `README.md`). A skill, agent or plugin change updates its feature doc and index row in the same PR.
 - No commits, pushes or PRs unless asked. Branch and PR; never push to main. Never commit secrets.
 
 ## Docs
-README.md, CHANGELOG.md; ideas in `IMPROVEMENTS.md`.
+README.md, CHANGELOG.md; feature docs in `docs/features/`; ideas in `IMPROVEMENTS.md`.
