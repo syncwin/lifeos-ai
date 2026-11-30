@@ -8,6 +8,10 @@
 ### Removed
 - `dev/scripts/sync_shared.py`: it read the `shared/` folder, which no longer exists; `dev/scripts/sync_plugin_refs.py` replaced it. Maintainer tooling only, nothing shipped changes.
 
+## [0.6.1] - 2026-11-30
+### Added
+- Shared rules: `Dev and work flow` section plus one-line owner rules folded into Approvals and Research (queue first, latest origin/main, feature doc with Tests, confirmed names, question box, small items keep moving, no half-built features, never solve a CAPTCHA, decisions in docs, user data and hosts apart from app code).
+
 ## [0.6.0] - 2026-11-21
 
 Breaking: five plugins instead of eight, and every module slug is renamed to the pattern `lifeos-<module>`. All plugins are released together at 0.6.0.

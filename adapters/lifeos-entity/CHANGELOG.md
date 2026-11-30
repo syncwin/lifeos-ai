@@ -1,5 +1,8 @@
 # Changelog
 
+## [0.6.1] - 2026-11-30
+- Shared rules copy refreshed (dev and work flow owner rules).
+
 ## [0.6.0] - 2026-11-21
 
 Breaking: the plugin `lifeos-entityos` is renamed `lifeos-entity`, and its skills are renamed to match (`lifeos-entityos` is now `lifeos-entity`). Uninstall `lifeos-entityos` and install `lifeos-entity`. Behaviour is unchanged. The plugin still needs the core `lifeos` plugin, which now holds the one LifeOS MCP connection (entity data is part of it).
