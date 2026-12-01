@@ -12,7 +12,7 @@ The core `lifeos` plugin (`adapters/claude/`) is the entry point: the `/lifeos` 
 - `lifeos-verify` agent: independent read-only check of a finished deliverable; never edits.
 
 ## How it works
-One MCP server `lifeos` (`.mcp.json`) configured by the `userConfig` options `lifeos_url` and `lifeos_token`; entity tools are part of it. Shared rules and guard recipes live once in `skills/lifeos/references/` and are copied into modules by `dev/scripts/sync_plugin_refs.py` using `dev/plugin-refs.json`. The router's `Routing table` names core skills; module skills sit in `Module routes`. Module switches turn knowledge and money on or off.
+One MCP server `lifeos` (`.mcp.json`) configured by the `userConfig` options `lifeos_url` and `lifeos_token`; entity tools are part of it. Shared rules and guard recipes live once in `skills/lifeos/references/` and are copied into modules by `dev/scripts/sync_plugin_refs.py` using `dev/plugin-refs.json`. The router's `Routing table` names core skills; module skills sit in `Module routes`. Module switches turn knowledge and money on or off. The shared `Dev and work flow` rule (0.6.2) also forbids changing approved features or unnamed code and requires a regression check before release.
 
 ## UI
 Not yet recorded.
