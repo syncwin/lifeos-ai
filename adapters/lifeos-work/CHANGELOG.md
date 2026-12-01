@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.6.2] - 2026-12-01
+### Changed
+- Shared rules copy: never alter an approved, owner-tested feature or existing code the request does not name; regression-check approved behaviours before release.
+
 ## [0.6.1] - 2026-11-30
 - Shared rules copy refreshed (dev and work flow owner rules).
 

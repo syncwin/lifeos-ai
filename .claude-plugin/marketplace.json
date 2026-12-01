@@ -27,7 +27,7 @@
         "feed",
         "productivity"
       ],
-      "version": "0.6.1"
+      "version": "0.6.2"
     },
     {
       "name": "lifeos-self",
@@ -47,7 +47,7 @@
         "self",
         "tasks"
       ],
-      "version": "0.6.1"
+      "version": "0.6.2"
     },
     {
       "name": "lifeos-work",
@@ -67,7 +67,7 @@
         "work",
         "planning"
       ],
-      "version": "0.6.1"
+      "version": "0.6.2"
     },
     {
       "name": "lifeos-device",
@@ -87,7 +87,7 @@
         "device",
         "backup"
       ],
-      "version": "0.6.1"
+      "version": "0.6.2"
     },
     {
       "name": "lifeos-entity",
@@ -107,7 +107,7 @@
         "entity",
         "facts"
       ],
-      "version": "0.6.1"
+      "version": "0.6.2"
     }
   ]
 }
