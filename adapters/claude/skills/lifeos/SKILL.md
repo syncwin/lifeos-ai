@@ -5,7 +5,7 @@ license: MIT
 ---
 
 # LifeOS (router)
-Needs: the LifeOS MCP connected (its entity tools: `search_context`, `get_entity`, `list_entities`; one connection, set in the core plugin options). Missing, or the cheapest call (`search_context("priorities")`) fails twice: follow `references/entityos-offline.md`; do not stop.
+Needs: the LifeOS MCP connected (its entity tools: `search_context`, `get_entity`, `list_entities`; one connection, set in the core plugin options). Missing, failed to connect, or the cheapest call (`search_context("priorities")`) fails twice: follow `references/entityos-offline.md`; do not stop.
 
 ## 1. Module map
 Classify the request, then load exactly one skill. Several modules means run them in the order listed, one at a time.
