@@ -23,7 +23,7 @@ def main():
     reg = load(ROOT / "dev" / "module-registry.json")
     core, core_dir = reg["core_plugin"], reg["core_folder"]
     want_dirs = {core_dir} | {f"lifeos-{m}" for m in reg["plugin_modules"]}
-    have_dirs = {d.name for d in ADAPTERS.iterdir() if d.is_dir()}
+    have_dirs = {d.name for d in ADAPTERS.iterdir() if d.is_dir() and d.name != "mcpb"}  # mcpb = desktop bundle, not a plugin
     problems = []
     for d in sorted(want_dirs - have_dirs):
         problems.append(f"registry module has no plugin folder: adapters/{d}")

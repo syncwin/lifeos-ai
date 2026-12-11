@@ -3,9 +3,11 @@
 ## [Unreleased]
 
 ### Changed
+- `dev/scripts/check_module_registry.py` ignores `adapters/mcpb` (a bundle, not a plugin).
 - Offline rule (`entityos-offline.md`): when the LifeOS MCP is missing or failed to connect, the router says once that the MCP URL option is unset or invalid, where to set it (`/plugin` manage > lifeos options) and the optional `<your server>/health` check, then continues without MCP. Module copies synced (#161).
 
 ### Added
+- `adapters/mcpb/`: LifeOS MCPB desktop bundle (mcp-remote bridge, URL and sensitive token options); feature doc `docs/features/mcpb.md` (#279).
 - `docs/features/` (repo root, not shipped): one feature doc per plugin and an index, plus the owner rule in `AGENTS.md` that every feature change updates its doc in the same PR.
 
 ### Removed

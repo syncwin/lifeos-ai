@@ -38,3 +38,4 @@ Anything not known is written as "Not yet recorded." Facts come from `plugin.jso
 | LifeOS Work (planning, log, report, results, content chain) | beta | 0.6.0 | [lifeos-work.md](lifeos-work.md) |
 | LifeOS Device (health, backup, files) | beta | 0.6.0 | [lifeos-device.md](lifeos-device.md) |
 | LifeOS Entity (owner facts) | beta | 0.6.0 | [lifeos-entity.md](lifeos-entity.md) |
+| LifeOS desktop bundle (MCPB, not a plugin) | beta | 0.1.0 | [mcpb.md](mcpb.md) |
