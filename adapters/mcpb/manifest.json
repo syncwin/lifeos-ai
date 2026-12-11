@@ -1,0 +1,59 @@
+{
+  "manifest_version": "0.3",
+  "name": "lifeos",
+  "display_name": "LifeOS",
+  "version": "0.1.0",
+  "description": "Connects Claude Desktop to your LifeOS MCP server.",
+  "long_description": "Bridges Claude Desktop to your own LifeOS MCP server over HTTP using mcp-remote. You enter your server URL and access token once; the token is stored by Claude Desktop, never in this bundle.",
+  "author": {
+    "name": "@wasimness",
+    "email": "support@syncwin.com",
+    "url": "https://syncwin.com"
+  },
+  "homepage": "https://syncwin.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/syncwin/lifeos-ai"
+  },
+  "documentation": "https://github.com/syncwin/lifeos-ai#readme",
+  "support": "https://github.com/syncwin/lifeos-ai/issues",
+  "license": "MIT",
+  "keywords": ["lifeos", "mcp", "remote"],
+  "server": {
+    "type": "node",
+    "entry_point": "server/index.js",
+    "mcp_config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote@0.18.1",
+        "${user_config.lifeos_url}",
+        "--header",
+        "Authorization:${AUTH_HEADER}"
+      ],
+      "env": {
+        "AUTH_HEADER": "Bearer ${user_config.lifeos_token}"
+      }
+    }
+  },
+  "user_config": {
+    "lifeos_url": {
+      "type": "string",
+      "title": "LifeOS MCP URL",
+      "description": "Full URL of your LifeOS MCP server. It ends in /mcp.",
+      "required": true
+    },
+    "lifeos_token": {
+      "type": "string",
+      "title": "LifeOS access token",
+      "description": "Access token for your LifeOS MCP server. Stored by Claude Desktop.",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "compatibility": {
+    "platforms": ["darwin", "win32", "linux"],
+    "runtimes": { "node": ">=18.0.0" }
+  },
+  "privacy_policies": ["https://syncwin.com/privacy-policy/"]
+}
