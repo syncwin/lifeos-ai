@@ -48,7 +48,7 @@ def main():
     rows = parse(section(text, "Module routes")) + parse(section(text, "Routing table"))
     cases = json.loads((ROOT / "dev/router-cases.json").read_text(encoding="utf-8"))["cases"]
     bad = [f"'{c['prompt']}' routed to {route(rows, c['prompt'])}, expected {c['expected']}" for c in cases if route(rows, c["prompt"]) != c["expected"]]
-    skills = {d.name for p in (ROOT / "adapters").iterdir() for d in (p / "skills").iterdir() if d.is_dir()} - {"lifeos"}
+    skills = {d.name for p in (ROOT / "adapters").iterdir() if (p / "skills").is_dir() for d in (p / "skills").iterdir() if d.is_dir()} - {"lifeos"}
     for s in sorted(skills):
         if sum(1 for c in cases if c["expected"] == s) < 2:
             bad.append(f"skill {s} has fewer than 2 router cases")
