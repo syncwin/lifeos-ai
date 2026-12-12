@@ -1,7 +1,7 @@
 {
   "name": "lifeos",
   "displayName": "LifeOS",
-  "version": "0.6.2",
+  "version": "0.6.3",
   "description": "LifeOS core: the /lifeos router, the one LifeOS MCP connection, shared rules, a verify agent, guard recipes and the feed, knowledge and money skills (knowledge and money off by default). Module plugins (work, device, entity, self) add the rest; every owner fact comes from your own LifeOS.",
   "author": {
     "name": "@wasimness",
@@ -39,7 +39,7 @@
   },
   "metadata": {
     "displayName": "LifeOS",
-    "version": "0.6.2",
+    "version": "0.6.3",
     "releaseStage": "alpha",
     "author": "@wasimness",
     "company": "SyncWin",
