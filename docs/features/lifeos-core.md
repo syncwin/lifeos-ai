@@ -1,5 +1,5 @@
 # LifeOS core
-**Status:** beta | **Since:** 0.6.0 | **Updated:** 0.6.0
+**Status:** beta | **Since:** 0.6.0 | **Updated:** 0.7.0
 
 ## Context
 The core `lifeos` plugin (`adapters/claude/`) is the entry point: the `/lifeos` router, the one LifeOS MCP connection, shared rules and guard recipes, a verify agent, and the feed, knowledge and money skills. Part of the five-plugin LifeOS marketplace; no owner fact is hardcoded, every fact comes from LifeOS MCP.
@@ -27,4 +27,5 @@ Not yet recorded.
 Release stage is alpha in `plugin.json`. The MCP URL option must be set; with it unset the server fails with INVALID_CONFIG; since the 0.6.2 line the router says so once (unset or invalid URL, set it in `/plugin` manage > lifeos options, optional `<your server>/health` check returning `{ok, version}`) and continues without MCP per `entityos-offline.md`. Sources: Claude Code plugin manifest reference, `userConfig` and MCP server validation (code.claude.com/docs/en/plugins-reference); the client reports the failure as INVALID_CONFIG "URL is unset or invalid". No router eval case: `cases.json` checks skill routing only, so this is checked by reading the reference. Not yet live-tested. Further limits: Not yet recorded.
 
 ## History
+- 0.7.0 (2026-12-22): progress report route; shared rules for merging related requests, appended plan decisions, paid tool limits and recall from all sources.
 - 0.6.0 (2026-11-21): five plugins; feed, knowledge and money moved into the core; one MCP server. See `CHANGELOG.md` for 0.5.x and earlier.
