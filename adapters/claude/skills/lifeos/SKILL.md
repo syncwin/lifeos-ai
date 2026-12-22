@@ -44,7 +44,7 @@ Read top to bottom; a row matches when any trigger phrase appears in the request
 |---|---|---|---|
 | 0 | sprint plan; plan my week; plan this week; deliver by friday; re-plan | `lifeos-work-sprint` | (none) |
 | 1 | log my work; log this work; log what i did; record what i did; note the decision; question queue | `lifeos-work-log` | (none) |
-| 2 | start my day; morning plan; end of day report; plan tomorrow; weekly wrap | `lifeos-work-report` | (none) |
+| 2 | start my day; morning plan; end of day report; plan tomorrow; weekly wrap; progress report | `lifeos-work-report` | (none) |
 | 3 | did that change work; check results; 28 day; baseline; did it pay off; how did that page perform | `lifeos-work-results` | (none) |
 | 4 | manager sent; new request; add this to my plan; is this a duplicate | `lifeos-work-intake` | (none) |
 | 5 | should this be a page; cluster these keywords; plan content for these queries; multi-constraint | `lifeos-work-demand` | (none) |

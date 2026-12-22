@@ -1,5 +1,5 @@
 # LifeOS Self
-**Status:** beta | **Since:** 0.6.0 | **Updated:** 0.6.0
+**Status:** beta | **Since:** 0.6.0 | **Updated:** 0.7.0
 
 ## Context
 `lifeos-self`: personal tasks, reminders and routines. Part of the five-plugin LifeOS marketplace; no owner fact is hardcoded, every fact comes from LifeOS MCP.
@@ -24,4 +24,5 @@ Not yet recorded.
 Release stage is alpha in `plugin.json`. Needs the core `lifeos` plugin and its MCP connection; module skills stop when its tools are missing. Further limits: Not yet recorded.
 
 ## History
+- 0.7.0 (2026-12-22): related earlier tasks are merged.
 - 0.6.0 (2026-11-21): renamed from `lifeos-selfos`; slugs are now `lifeos-self-<stage>`.

@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.7.0] - 2026-12-22
+### Changed
+- Add-client recipe: adding a unit later, and a worked example.
+- Shared rules copy: request merging, appended decisions, paid-tool budget guard, recall across all sources.
+
 ## [0.6.2] - 2026-12-01
 ### Changed
 - Shared rules copy: never alter an approved, owner-tested feature or existing code the request does not name; regression-check approved behaviours before release.

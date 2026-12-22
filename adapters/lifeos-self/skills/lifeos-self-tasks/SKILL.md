@@ -9,7 +9,7 @@ Needs: LifeOS MCP; task store (`${CLAUDE_PLUGIN_ROOT}/references/tracker.md`).
 For self tasks, the core `lifeos` plugin is required: if its MCP tools are missing, say so and stop.
 Start: run the `lifeos` router first if it has not run.
 
-1. Capture: save the user's words verbatim as the title, then due date, priority, owner. Ask only for what is missing.
+1. Capture: save the user's words verbatim as the title, then due date, priority, owner. Ask only for what is missing. A related earlier task takes it in instead of a second one (`${CLAUDE_PLUGIN_ROOT}/references/rules.md`, Dev and work flow).
 2. Review: list open tasks by due date, overdue first, at most two in progress.
 3. Change or close: update the row; no deletes (`${CLAUDE_PLUGIN_ROOT}/references/rules.md`, Task store).
 4. Priority rules and categories: `search_context("priorities")`.

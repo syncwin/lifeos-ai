@@ -26,6 +26,10 @@
       "expected": "lifeos-work-report"
     },
     {
+      "prompt": "give me a progress report",
+      "expected": "lifeos-work-report"
+    },
+    {
       "prompt": "did that change work",
       "expected": "lifeos-work-results"
     },
