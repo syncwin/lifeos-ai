@@ -38,6 +38,8 @@ jobs:
           os.makedirs("dist", exist_ok=True)
           versions = set()
           for root in sorted(glob.glob("adapters/*/")):
+              if os.path.basename(os.path.normpath(root)) == "mcpb":
+                  continue  # desktop bundle, not a plugin
               meta = json.load(open(os.path.join(root, ".claude-plugin", "plugin.json"), encoding="utf-8"))
               versions.add(meta["version"])
               out = os.path.join(os.getcwd(), "dist", meta["name"] + ".plugin")
