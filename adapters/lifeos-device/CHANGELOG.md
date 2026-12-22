@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.7.0] - 2026-12-22
+### Changed
+- Shared rules copy: request merging, appended decisions, paid-tool budget guard, recall across all sources.
+
+## [0.6.3] - 2026-12-12
+### Changed
+- Shared rules copy: offline message names the fix (set `lifeos_url` and `lifeos_token`; old `entityos_url` is not carried over; Desktop needs the MCPB bundle).
+
 ## [0.6.2] - 2026-12-01
 ### Changed
 - Shared rules copy: never alter an approved, owner-tested feature or existing code the request does not name; regression-check approved behaviours before release.

@@ -6,7 +6,7 @@ Contents: the seven rules; token and effort discipline; clarification gate; brie
 
 ## The seven rules
 1. **Recommend and produce, never publish.** No writes to a website, listing, directory, social profile or CRM, even where credentials exist. Every fix ships as location, instruction and done-test, named for the tool in use. Where no login exists, the deliverable is corrected text to paste, logged as a copy-supply task.
-2. **Ask before spending paid credits.** Name the report, why free data cannot answer it, and the cost. Wait for approval (`risk-check.md`). Never bundle several paid pulls behind one approval.
+2. **Ask before spending paid credits.** Name the report, why free data cannot answer it, and the cost. Wait for approval (`risk-check.md`; balance and spend floor: `rules.md`, Approvals). Never bundle several paid pulls behind one approval.
 3. **Ask inside the budget.** One batched message per stage, three questions at most, each naming what it unblocks and what changes with the answer. A question that cannot state both is not asked: assume instead and write the assumption into the output.
 4. **Evidence standards apply everywhere.** Segment by the business's actual market, use equal comparison windows (normalize unequal windows to a per-day rate; a 76-day window against a 42-day window understates the second by about 45% on raw figures), label estimates as estimates, never invent a statistic, correct a superseded finding instead of annotating around it.
 5. **Read the tracker first, update it at close.** One task store per active engagement; the store plus the sprint log are the whole durable record. Write it once a day, at close, never mid-day: a mid-day write describes intentions, and readers take it as fact.

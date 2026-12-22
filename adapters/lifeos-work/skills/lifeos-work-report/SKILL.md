@@ -14,11 +14,12 @@ Start: run the `lifeos` router first if it has not run.
 3. Start: priorities, objectives in triage order, blockers, open manager questions, task plan with estimates.
 4. End: finished, produced, carried; evidence per item; one tracker write for the whole day. Last working day of the week folds in the week end.
 5. Plain words, no jargon. Verify against the log before saving.
+6. Progress report: cover only the scope asked. First a table with rows for bug fixes, small items, major items and total, each "x of y" done and %, where done means finished only; then plain words, with no number missing what it counts. It writes nothing to the tracker.
 
 ## Done check
 Graded by the `lifeos-verify` agent plus the common Done check lines.
 - The report uses the audience's headings and plain words, and every item has evidence from the log.
-- One tracker write for the whole day; the report was checked against the log before saving.
+- One tracker write for the whole day (none for a progress report); the report was checked against the log before saving.
 
 ## Handoff
 Delivered: A day-start or day-end report, saved after the verifier pass.

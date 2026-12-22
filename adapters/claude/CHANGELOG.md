@@ -1,11 +1,24 @@
 # Changelog
 
-## [Unreleased]
-
+## [0.7.0] - 2026-12-22
 ### Changed
+- Work report: progress report format (scope asked only, x of y table with %, done means finished); router phrase "progress report".
+- Requests: related earlier requests are merged into one linked item; a conflict is asked in a question box (intake, self tasks, shared rules).
+- Plans: decisions are appended, never a rewrite unless asked.
+- Paid tools and scrapers: balance check, cost estimate, owner's spend floor, free option first.
+- Sprint: capacity or priority ratio and per-target exceptions are owner settings (65% only as fallback); tracked lists read each run; third-party tasks wait for owner review.
+- Add-client recipe: adding a unit later, and a worked example.
+- Recall of shared items asks all sources and origins.
+
+## [0.6.3] - 2026-12-12
+### Changed
+- Offline rule (`entityos-offline.md`): the unset-URL message now names the fix: set `lifeos_url` and `lifeos_token`; an old `entityos_url` value is not migrated (re-enter it); Claude Desktop's "Finish setup" does not substitute `${user_config.*}` or send headers, so use the MCPB bundle for Connectors. Docs list no option-migration mechanism, so none is built.
+- `dev/scripts/check_module_routes.py` skips `adapters/mcpb` (no `skills/` folder; it crashed).
+- `dev/scripts/check_module_registry.py` ignores `adapters/mcpb` (a bundle, not a plugin).
 - Offline rule (`entityos-offline.md`): when the LifeOS MCP is missing or failed to connect, the router says once that the MCP URL option is unset or invalid, where to set it (`/plugin` manage > lifeos options) and the optional `<your server>/health` check, then continues without MCP. Module copies synced (#161).
 
 ### Added
+- `adapters/mcpb/`: LifeOS MCPB desktop bundle (mcp-remote bridge, URL and sensitive token options); feature doc `docs/features/mcpb.md` (#279).
 - `docs/features/` (repo root, not shipped): one feature doc per plugin and an index, plus the owner rule in `AGENTS.md` that every feature change updates its doc in the same PR.
 
 ### Removed
