@@ -50,6 +50,7 @@ jobs:
       - name: Validate every plugin for the directory (blocking)
         run: |
           for d in adapters/*/; do
+            [ -d "${d}.claude-plugin" ] || continue  # adapters/mcpb is a desktop bundle, not a plugin
             echo "== $d"
             python .checker-tools/dev/aiaddon-review/scripts/validate_extension.py "${d%/}" --strict --target directory --require-meta author,company || exit 1
           done

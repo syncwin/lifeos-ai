@@ -23,7 +23,7 @@ claude plugin marketplace add syncwin/lifeos-ai
 claude plugin install lifeos@syncwin-lifeos
 claude plugin install lifeos-work@syncwin-lifeos
 ```
-Add any other module the same way. Then open `/plugin`, choose Installed, Configure options for the core `lifeos`, and set the two options: `lifeos_url` (your LifeOS MCP URL) and `lifeos_token` (your access token, stored in secure storage and marked sensitive). Until both are set the LifeOS connection shows as invalid. The plugins are text only and need no Python or other install. Module plugins have no options and no connection; without the core they say so and stop.
+Add any other module the same way. Then open `/plugin`, choose Installed, Configure options for the core `lifeos`, and set the two options: `lifeos_url` (your LifeOS MCP URL) and `lifeos_token` (your access token, stored in secure storage and marked sensitive). Until both are set the LifeOS connection shows as invalid. Upgrading from an EntityOS-era install: the old `entityos_url` value is not carried over, so enter it again as `lifeos_url`. Claude Desktop's "Finish setup" does not fill plugin options; use the MCPB bundle for the Connectors screen. The plugins are text only and need no Python or other install. Module plugins have no options and no connection; without the core they say so and stop.
 
 ## Connector
 | Connector | Used by | Purpose | Auth | Data sent |
