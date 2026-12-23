@@ -2,7 +2,7 @@
 
 PC and phone health, backups, files and automation. One of the LifeOS plugins; read the overview in the [lifeos-ai repository](https://github.com/syncwin/lifeos-ai).
 
-**Version** 0.6.0 - **Author** SyncWin - **License** MIT
+**Version** 0.8.0 - **Author** SyncWin - **License** MIT
 
 **Needs the core `lifeos` plugin.** The core holds the LifeOS MCP connection, the `/lifeos` router, the shared rules and the verify agent. This plugin has no connection or options of its own. If the core is missing or its tools are unavailable, the skills say so and stop.
 

@@ -10,7 +10,7 @@ For work draft, the core `lifeos` plugin is required: if its MCP tools are missi
 Start: run the `lifeos` router first if it has not run.
 
 1. Priority: brief, then this skill, then defaults. Follow the brief's sections and order; a conflict is raised, not settled silently. A draft with no brief: its own headings count as the brief, keep substance, cut only true repetition, and propose (never insert) missing parts.
-2. Load the voice first, never a generic one: `search_context("voice")`, `search_context("audience")`, `search_context("conversion definition")`. Hold one point of view from start to finish. Missing voice: ask once.
+2. Load the voice first, never a generic one over it: `search_context("voice")`, `search_context("audience")`, `search_context("conversion definition")`. Hold one point of view from start to finish. Missing voice: ask once; still none set, write plain, professional and friendly, and say so. A brand's or user's own voice always wins.
 3. Every factual claim traces to a fact-table row. No row: mark it unverified in the hand-off note, do not state it as fact. A claim attributed to a named source must exist in that source.
 4. Required legal or regulatory wording is copied exactly from the stored claim (`search_context("required clauses, disclaimers")`) and cited by claim ID. Missing: [UNKNOWN], ask.
 5. Never invent an owner or business fact (names, addresses, offers, contact routes); read it from LifeOS entity data or leave it [UNKNOWN].

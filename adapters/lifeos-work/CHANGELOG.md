@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.0] - 2026-12-24
+### Changed
+- Work report: progress shown by state (built, in final checks, merged or delivered, live, queued or waiting on you, not started); percent counts what is built.
+- Work report, day start: what changed is marked keep, adapt, merge or replace; third-party tasks stay on hold until reviewed.
+- Work draft: with no brand or user voice set, the default is plain, professional and friendly.
+- Shared rules: modules and features turn off cleanly; a settings switch only where essential and only with the user's pick.
+
 ## [0.7.0] - 2026-12-22
 ### Changed
 - Progress report format; request merging at intake; sprint ratio, exceptions, tracked lists and third-party review.

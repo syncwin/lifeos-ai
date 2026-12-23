@@ -2,7 +2,7 @@
 
 LifeOS is a set of Claude plugins for running your own work, devices and life from one place. One core plugin holds the router (`/lifeos`), the LifeOS connection, the shared rules, the verify agent and guard recipes. Four module plugins add the rest. Install the core plus the modules you use.
 
-**Version** 0.6.0 (all plugins released together) - **Author** SyncWin - **License** MIT
+**Version** 0.8.0 (all plugins released together) - **Author** SyncWin - **License** MIT
 
 **No personal data ships with it.** Every owner fact (priorities, brands, voice, allowed repos) is read at run time from your own LifeOS MCP endpoint, through the core plugin.
 
