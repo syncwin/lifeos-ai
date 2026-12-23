@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.8.0] - 2026-12-24
+### Changed
+- Shared rules copy: modules and features turn off cleanly; a settings switch only where essential and only with the user's pick.
+
 ## [0.7.0] - 2026-12-22
 ### Changed
 - Shared rules copy: request merging, appended decisions, paid-tool budget guard, recall across all sources.
