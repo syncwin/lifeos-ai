@@ -33,9 +33,9 @@ Anything not known is written as "Not yet recorded." Facts come from `plugin.jso
 
 | Feature | Status | Since | File |
 |---|---|---|---|
-| LifeOS core (router, feed, knowledge, money, verify agent, MCP) | beta | 0.8.0 | [lifeos-core.md](lifeos-core.md) |
-| LifeOS Self (tasks, reminders, routines) | beta | 0.8.0 | [lifeos-self.md](lifeos-self.md) |
-| LifeOS Work (planning, log, report, results, content chain) | beta | 0.8.0 | [lifeos-work.md](lifeos-work.md) |
+| LifeOS core (router, feed, knowledge, money, verify agent, MCP) | beta | 0.6.0 | [lifeos-core.md](lifeos-core.md) |
+| LifeOS Self (tasks, reminders, routines) | beta | 0.6.0 | [lifeos-self.md](lifeos-self.md) |
+| LifeOS Work (planning, log, report, results, content chain) | beta | 0.6.0 | [lifeos-work.md](lifeos-work.md) |
 | LifeOS Device (health, backup, files) | beta | 0.6.0 | [lifeos-device.md](lifeos-device.md) |
-| LifeOS Entity (owner facts) | beta | 0.8.0 | [lifeos-entity.md](lifeos-entity.md) |
+| LifeOS Entity (owner facts) | beta | 0.6.0 | [lifeos-entity.md](lifeos-entity.md) |
 | LifeOS desktop bundle (MCPB, not a plugin) | beta | 0.1.0 | [mcpb.md](mcpb.md) |

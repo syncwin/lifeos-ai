@@ -14,7 +14,7 @@ Start: run the `lifeos` router first if it has not run.
 3. Start: first look at what changed since the last look and mark each change keep, adapt, merge or replace (a third-party task stays on hold until the user has reviewed it). Then priorities, objectives in triage order, blockers, open manager questions, task plan with estimates.
 4. End: finished, produced, carried; evidence per item; one tracker write for the whole day. Last working day of the week folds in the week end.
 5. Plain words, no jargon. Verify against the log before saving.
-6. Progress report: cover only the scope asked. First a table with rows for bug fixes, small items, major items and total, each "x of y" built and %, where the percent counts what is built. Show each state apart: built, in final checks, merged or delivered, live, queued or waiting on the user, not started. Then plain words, with no number missing what it counts. It writes nothing to the tracker.
+6. Progress report: cover only the scope asked. First a table with rows for bug fixes, small items, major items and total, each "x of y" built and %, where the percent counts what is built (in final checks, merged or delivered and live count as built). Show each state apart: built, in final checks, merged or delivered, live, queued or waiting on the user, not started. Then plain words, with no number missing what it counts. It writes nothing to the tracker.
 
 ## Done check
 Graded by the `lifeos-verify` agent plus the common Done check lines.
