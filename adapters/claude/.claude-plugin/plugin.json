@@ -1,8 +1,8 @@
 {
   "name": "lifeos",
   "displayName": "LifeOS",
-  "version": "0.8.0",
-  "description": "LifeOS core: the /lifeos router, the one LifeOS MCP connection, shared rules, a verify agent, guard recipes and the feed, knowledge and money skills (knowledge and money off by default). Module plugins (work, device, entity, self) add the rest; every owner fact comes from your own LifeOS.",
+  "version": "0.9.0",
+  "description": "LifeOS core: the /lifeos router, the shared rules, a verify agent, guard recipes and the feed, knowledge and money skills (knowledge and money off by default). Module plugins (work, device, entity, self) add the rest; every owner fact comes from your own LifeOS, through the LifeOS connector you add yourself.",
   "author": {
     "name": "@wasimness",
     "company": "SyncWin",
@@ -24,22 +24,9 @@
   "supportUrl": "https://github.com/syncwin/lifeos-ai/issues",
   "privacyPolicyUrl": "https://syncwin.com/privacy-policy/",
   "termsOfServiceUrl": "https://syncwin.com/terms-and-conditions/",
-  "userConfig": {
-    "lifeos_url": {
-      "type": "string",
-      "title": "LifeOS MCP URL",
-      "description": "URL of your own LifeOS MCP endpoint."
-    },
-    "lifeos_token": {
-      "type": "string",
-      "title": "LifeOS access token",
-      "description": "Token for your LifeOS MCP endpoint. Stored in secure storage.",
-      "sensitive": true
-    }
-  },
   "metadata": {
     "displayName": "LifeOS",
-    "version": "0.8.0",
+    "version": "0.9.0",
     "releaseStage": "alpha",
     "author": "@wasimness",
     "company": "SyncWin",

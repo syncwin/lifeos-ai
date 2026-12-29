@@ -6,7 +6,7 @@ license: MIT
 
 # Work Writing Check
 Needs: LifeOS MCP.
-For work writing, the core `lifeos` plugin is required: if its MCP tools are missing, say so and stop.
+For work writing, the core `lifeos` plugin is required: if the LifeOS MCP tools are missing, say so and stop.
 Start: run the `lifeos` router first if it has not run.
 
 1. Voice, language variant, banned terms: `search_context("voice")`. Missing: ask once.

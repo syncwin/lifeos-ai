@@ -6,7 +6,7 @@ license: MIT
 
 # Self Routines
 Needs: LifeOS MCP; task store.
-For self routines, the core `lifeos` plugin is required: if its MCP tools are missing, say so and stop.
+For self routines, the core `lifeos` plugin is required: if the LifeOS MCP tools are missing, say so and stop.
 Start: run the `lifeos` router first if it has not run.
 
 1. Read the routine from `search_context("routines")`; if none, draft one with the user: name, trigger time, ordered steps, 10 steps maximum.

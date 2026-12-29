@@ -6,7 +6,7 @@ license: MIT
 
 # LifeOS Entity
 Needs: LifeOS MCP.
-Needs the core `lifeos` plugin for the MCP connection and shared rules; if its tools are missing, say so and stop.
+Needs the core `lifeos` plugin for the shared rules, and a connected LifeOS server; if either is missing, say so and stop.
 Start: run the `lifeos` router first if it has not run.
 
 0. LifeOS MCP missing or its cheapest call fails twice: `${CLAUDE_PLUGIN_ROOT}/references/entityos-offline.md`.

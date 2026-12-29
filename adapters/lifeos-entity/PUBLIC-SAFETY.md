@@ -15,7 +15,7 @@ This repository is public. Only what is listed under "May be public" is publishe
 - Local absolute user paths; private notes, logs, memory or progress files
 
 ## Where private values live instead
-- This plugin has no options and holds no connection. The LifeOS MCP endpoint URL and access token are options of the core `lifeos` plugin, stored locally as a sensitive setting and never written to a file in this repository.
+- This plugin has no options and holds no connection. Your LifeOS server address and sign-in stay in your own Claude connector settings and are never written to a file in this repository.
 
 ## Checks
 - `python dev/aiaddon-review/scripts/scan_secrets.py . --history` (working tree plus full git history, run with the aiaddon checker scripts) before every release

@@ -6,7 +6,7 @@ license: MIT
 
 # Device Backup
 Needs: LifeOS MCP; access to backup logs or status.
-For device backup, the core `lifeos` plugin is required: if its MCP tools are missing, say so and stop.
+For device backup, the core `lifeos` plugin is required: if the LifeOS MCP tools are missing, say so and stop.
 Start: run the `lifeos` router first if it has not run.
 
 1. Backup policy (what, where, how often): `search_context("devices and policies")`.

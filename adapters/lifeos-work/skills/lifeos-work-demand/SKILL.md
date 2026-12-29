@@ -6,7 +6,7 @@ license: MIT
 
 # Work Demand Test
 Needs: LifeOS MCP.
-For work demand, the core `lifeos` plugin is required: if its MCP tools are missing, say so and stop.
+For work demand, the core `lifeos` plugin is required: if the LifeOS MCP tools are missing, say so and stop.
 Start: run the `lifeos` router first if it has not run.
 
 1. Markets and audiences: `search_context("markets, audiences")`.

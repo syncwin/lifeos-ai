@@ -6,7 +6,7 @@ license: MIT
 
 # Work Draft
 Needs: LifeOS MCP; a brief and its fact table.
-For work draft, the core `lifeos` plugin is required: if its MCP tools are missing, say so and stop.
+For work draft, the core `lifeos` plugin is required: if the LifeOS MCP tools are missing, say so and stop.
 Start: run the `lifeos` router first if it has not run.
 
 1. Priority: brief, then this skill, then defaults. Follow the brief's sections and order; a conflict is raised, not settled silently. A draft with no brief: its own headings count as the brief, keep substance, cut only true repetition, and propose (never insert) missing parts.

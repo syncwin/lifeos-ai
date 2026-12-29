@@ -6,7 +6,7 @@ license: MIT
 
 # Self Reminders
 Needs: LifeOS MCP; a reminder channel (calendar or messaging connector) if one is connected.
-For self reminders, the core `lifeos` plugin is required: if its MCP tools are missing, say so and stop.
+For self reminders, the core `lifeos` plugin is required: if the LifeOS MCP tools are missing, say so and stop.
 Start: run the `lifeos` router first if it has not run.
 
 1. Parse what, when, repeat. Resolve relative dates with `search_context("personal schedule preferences")` (timezone, quiet hours). Ambiguous time: ask once.
