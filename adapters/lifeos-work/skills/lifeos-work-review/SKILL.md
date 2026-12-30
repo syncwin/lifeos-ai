@@ -6,7 +6,7 @@ license: MIT
 
 # Work Review
 Needs: LifeOS MCP; the draft, its brief and its fact table.
-For work review, the core `lifeos` plugin is required: if its MCP tools are missing, say so and stop.
+For work review, the core `lifeos` plugin is required: if the LifeOS MCP tools are missing, say so and stop.
 Start: run the `lifeos` router first if it has not run.
 
 1. Pass 0: confirm the humanize pass ran on the whole draft. Cold draft: run it now. Tool missing: say so, apply the fallback, record the substitution; never mark it passed.

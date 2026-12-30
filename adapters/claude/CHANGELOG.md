@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.9.0] - 2026-12-29
+### Removed
+- The core plugin's MCP entry (`.mcp.json`) and the options `lifeos_url` and `lifeos_token`. Claude chat and Cowork do not fill plugin options, so "Finish setup" never completed and left an unusable entry beside the real connector (#499). The plugin now uses the LifeOS connector you add yourself.
+
+### Changed
+- Offline rule, README and safety notes say how to connect LifeOS.
+
+### Migration
+Claude Code users who set the two options: add the server once with `claude mcp add --transport http lifeos <your server>/mcp --header "Authorization: Bearer <your token>"`. In the Claude app, add it under Connectors (nothing to do if it is already there).
+
 ## [0.8.0] - 2026-12-24
 ### Changed
 - Work report: progress shown by state (built, in final checks, merged or delivered, live, queued or waiting on you, not started); percent counts what is built.

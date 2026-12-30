@@ -4,7 +4,7 @@ Facts about the owner, brands, people and sources. One of the LifeOS plugins; re
 
 **Version** 0.8.0 - **Author** SyncWin - **License** MIT
 
-**Needs the core `lifeos` plugin.** The core holds the LifeOS MCP connection, the `/lifeos` router, the shared rules and the verify agent. This plugin has no connection or options of its own. If the core is missing or its tools are unavailable, the skills say so and stop.
+**Needs the core `lifeos` plugin.** The core holds the `/lifeos` router, the shared rules and the verify agent. The LifeOS tools come from your own LifeOS connector. If the core or those tools are unavailable, the skills say so and stop.
 
 **No personal data ships with it.** Every owner fact is read at run time from your own LifeOS MCP endpoint through the core plugin.
 

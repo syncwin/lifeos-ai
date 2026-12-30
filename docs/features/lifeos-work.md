@@ -1,5 +1,5 @@
 # LifeOS Work
-**Status:** beta | **Since:** 0.6.0 | **Updated:** 0.8.0
+**Status:** beta | **Since:** 0.6.0 | **Updated:** 0.9.0
 
 ## Context
 `lifeos-work`: work planning, logging, reports, results, requests, content planning, writing checks and the content chain. Part of the five-plugin LifeOS marketplace; no owner fact is hardcoded, every fact comes from LifeOS MCP.
@@ -21,9 +21,10 @@ Not yet recorded.
 - Validator (per plugin folder, 0 errors and 0 warnings): `python -I -X utf8 <aiaddon>/dev/aiaddon-review/scripts/validate_extension.py adapters/lifeos-work --strict --target directory --require-meta author,company`. Manifest: `claude plugin validate adapters/lifeos-work --strict`. Shared refs: `python -I -X utf8 dev/scripts/sync_plugin_refs.py --check`. Cross-plugin routes: `python -I -X utf8 dev/scripts/check_module_routes.py` (cases in `dev/router-cases.json`). Registry: `python -I -X utf8 dev/scripts/check_module_registry.py`.
 
 ## Limits & known issues
-Release stage is alpha in `plugin.json`. Needs the core `lifeos` plugin and its MCP connection; module skills stop when its tools are missing. Further limits: Not yet recorded.
+Release stage is alpha in `plugin.json`. Needs the core `lifeos` plugin and a LifeOS connector; module skills stop when its tools are missing. Further limits: Not yet recorded.
 
 ## History
+- 0.9.0 (2026-12-29): connection moved to the user's own LifeOS connector (#499).
 - 0.8.0 (2026-12-24): progress by state, daily change check, default draft voice, shared rule for switches.
 - 0.7.0 (2026-12-22): progress report format, request merging, sprint ratio and third-party review.
 - 0.6.0 (2026-11-21): renamed from `lifeos-workos`; slugs are now `lifeos-work-<stage>`. 0.5.1 added the agent factory workflow.

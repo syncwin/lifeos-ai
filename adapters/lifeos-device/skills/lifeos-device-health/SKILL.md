@@ -6,7 +6,7 @@ license: MIT
 
 # Device Health
 Needs: LifeOS MCP for the device list; a device reader (shell or MCP) for readings.
-For device health, the core `lifeos` plugin is required: if its MCP tools are missing, say so and stop.
+For device health, the core `lifeos` plugin is required: if the LifeOS MCP tools are missing, say so and stop.
 Start: run the `lifeos` router first if it has not run.
 
 1. Devices and thresholds: `search_context("devices and policies")`.

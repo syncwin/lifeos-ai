@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.9.0] - 2026-12-29
+### Changed
+- The core plugin ships no LifeOS connection or options any more; the skills use your own LifeOS connector (#499). Claude Code migration: see the core CHANGELOG.
+
 ## [0.8.0] - 2026-12-24
 ### Changed
 - Work report: progress shown by state (built, in final checks, merged or delivered, live, queued or waiting on you, not started); percent counts what is built.

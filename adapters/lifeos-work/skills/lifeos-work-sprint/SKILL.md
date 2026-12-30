@@ -6,7 +6,7 @@ license: MIT
 
 # Work Sprint
 Needs: LifeOS MCP; task store.
-For work sprint, the core `lifeos` plugin is required: if its MCP tools are missing, say so and stop.
+For work sprint, the core `lifeos` plugin is required: if the LifeOS MCP tools are missing, say so and stop.
 Start: run the `lifeos` router first if it has not run.
 
 1. Ask priorities first. Read `search_context("priorities")`, `search_context("working hours, capacity, owners per task type")`, `search_context("capacity or priority ratio, per-target exceptions, tracked lists")`.

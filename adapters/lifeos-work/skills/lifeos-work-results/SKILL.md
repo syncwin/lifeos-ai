@@ -6,7 +6,7 @@ license: MIT
 
 # Work Results
 Needs: LifeOS MCP; task store; a metric source.
-For work results, the core `lifeos` plugin is required: if its MCP tools are missing, say so and stop.
+For work results, the core `lifeos` plugin is required: if the LifeOS MCP tools are missing, say so and stop.
 Start: run the `lifeos` router first if it has not run.
 
 1. Metric source, region filter, KPI definitions: `search_context("metric source, region filter, KPI definitions")`.

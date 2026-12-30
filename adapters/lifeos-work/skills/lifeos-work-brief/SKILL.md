@@ -6,7 +6,7 @@ license: MIT
 
 # Work Brief
 Needs: LifeOS MCP; a fact table from `lifeos-work-research`.
-For work brief, the core `lifeos` plugin is required: if its MCP tools are missing, say so and stop.
+For work brief, the core `lifeos` plugin is required: if the LifeOS MCP tools are missing, say so and stop.
 Start: run the `lifeos` router first if it has not run.
 
 1. Source. A research file exists: build from it. Only a topic or notes: do not outline, go to `lifeos-work-research` first. An approved brief needs changes: edit it in place and state the change in one line on top.

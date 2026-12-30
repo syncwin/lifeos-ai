@@ -6,7 +6,7 @@ license: MIT
 
 # Work Log
 Needs: task store (`${CLAUDE_PLUGIN_ROOT}/references/tracker.md`); LifeOS MCP for tag vocabulary.
-For work log, the core `lifeos` plugin is required: if its MCP tools are missing, say so and stop.
+For work log, the core `lifeos` plugin is required: if the LifeOS MCP tools are missing, say so and stop.
 Start: run the `lifeos` router first if it has not run.
 Method (log line format, sprint log versus tracker, baselines, question queue): `${CLAUDE_PLUGIN_ROOT}/references/execution-and-reporting.md`, `${CLAUDE_PLUGIN_ROOT}/references/core-rules.md`.
 

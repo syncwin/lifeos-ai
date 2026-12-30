@@ -5,7 +5,7 @@ license: MIT
 ---
 
 # LifeOS (router)
-Needs: the LifeOS MCP connected (its entity tools: `search_context`, `get_entity`, `list_entities`; one connection, set in the core plugin options). Missing, failed to connect, or the cheapest call (`search_context("priorities")`) fails twice: follow `references/entityos-offline.md`; do not stop.
+Needs: the LifeOS MCP connected (its entity tools: `search_context`, `get_entity`, `list_entities`; one connection, the user's own LifeOS connector; this plugin ships none). Missing, failed to connect, or the cheapest call (`search_context("priorities")`) fails twice: follow `references/entityos-offline.md`; do not stop.
 
 ## 1. Module map
 Classify the request, then load exactly one skill. Several modules means run them in the order listed, one at a time.
@@ -86,7 +86,7 @@ The skills that live in this plugin. A request that matches no module route abov
 
 **Default when no row matches:** if the request is about the owner's own work, tasks, devices, money or saves but fits no row, ask one closed question and stop: "Is this (a) work, (b) personal tasks and reminders, (c) devices and backups, (d) money, (e) saves and learning, or (f) none of these?" A request to decide what to focus on today stays in this router: read `search_context("priorities")`, ask once if missing, never invent one. Never start the task itself in the routing step.
 
-**Plugins:** four modules ship as their own plugins (`lifeos-work`, `lifeos-device`, `lifeos-entity`, `lifeos-self`); this core plugin holds the one LifeOS MCP connection, the router, shared rules, the verify agent and the skills `lifeos-feed`, `lifeos-knowledge` and `lifeos-money` (knowledge and money are parked: off by default, switched on per the module list). If the chosen module plugin is not installed, say so, name it and stop; never do its work from memory.
+**Plugins:** four modules ship as their own plugins (`lifeos-work`, `lifeos-device`, `lifeos-entity`, `lifeos-self`); this core plugin holds the router, shared rules, the verify agent and the skills `lifeos-feed`, `lifeos-knowledge` and `lifeos-money` (knowledge and money are parked: off by default, switched on per the module list). If the chosen module plugin is not installed, say so, name it and stop; never do its work from memory.
 
 **How to load the chosen skill:** call the Skill tool with the full slug `<plugin>:<skill>`, where the plugin is the module's own plugin, or `lifeos` for the core skills (for example `lifeos-work:lifeos-work-sprint`, `lifeos-self:lifeos-self-tasks`, `lifeos:lifeos-feed`) and follow it. On a surface without the Skill tool, read that skill's `SKILL.md` by relative path from its plugin folder and follow it. The core's shared rules are in `references/` below the `lifeos` skill folder. Before calling a deliverable done, run the `lifeos-verify` agent on it.
 
